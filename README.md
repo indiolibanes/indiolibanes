@@ -11,12 +11,12 @@
   <img src="assets/animations/prismatic-divider.gif" width="360" height="6" alt="">
 </picture>
 
-I design knowledge systems, write narratives and explore digital experiences through technology.
+I design knowledge systems, write narratives and build digital experiences at the intersection of technology, language and aesthetics. My practice combines information architecture, creative experimentation and AI-assisted development.
 
 ## Main skills
 
 Information Architecture · Knowledge Management · Scriptwriting · Technical Writing<br>
-Creative Technology · AI-Assisted Development
+Creative Technology · UX Writing · Automation · AI-Assisted Development
 
 ## Tools & technologies
 
@@ -30,7 +30,13 @@ Creative Technology · AI-Assisted Development
 
 ## Selected projects
 
-[Portfolio](https://indiolibanes.dev) · [Horologiarius](https://horologiarius.com) · [RHEA](https://github.com/indiolibanes/RHEA) · [Sophia](https://indiolibanes.dev/sophia/)
+[Portfolio](https://indiolibanes.dev) · [Horologiarius](https://horologiarius.com) · [Sophia](https://indiolibanes.dev/sophia/)
+
+**[RHEA](https://github.com/indiolibanes/RHEA)** — A self-hosted workspace for digital libraries, cloud storage and AI assistants.
+
+**[Praxis](https://github.com/indiolibanes/Praxis)** — A professional workspace for organizing opportunities, applications and reusable answers, with an MCP server for AI assistants.
+
+Both projects are under active development.
 
 ## Contact me
 
