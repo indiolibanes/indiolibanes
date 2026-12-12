@@ -20,13 +20,16 @@ Creative Technology · UX Writing · Automation · AI-Assisted Development
 
 ## Tools & technologies
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
+<img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="40" height="40">
 <img src="https://skillicons.dev/icons?i=obsidian" alt="Obsidian" title="Obsidian" width="40" height="40">
 <img src="https://skillicons.dev/icons?i=md" alt="Markdown" title="Markdown" width="40" height="40">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
 <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/astro/astro-original.svg" alt="Astro" title="Astro" width="40" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40">
-<img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" title="Three.js" width="40" height="40">
+
+Figma · Obsidian · Markdown · Git · GitHub · Cloudflare
+
+I also use generative AI as part of my research, writing, prototyping and development workflows.
 
 ## Selected projects
 
