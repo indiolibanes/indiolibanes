@@ -15,19 +15,14 @@ I design knowledge systems, write narratives and build digital experiences at th
 
 ## Main skills
 
-Information Architecture · Knowledge Management · Storytelling · Scriptwriting<br>
-Creative Technology · UX Writing · Technical Writing · Automation · AI-Assisted Development
+✨ **Creativity & Creative Technology** · 🗂️ **Information Architecture**<br>
+📖 **Storytelling & Scriptwriting** · ✍️ **UX & Technical Writing**<br>
+🧠 **Lateral Thinking** · 💬 **AI Prompting & Evaluation**<br>
+🌐 **English Reading & Writing** · 📚 **Knowledge Management**
 
-## Tools & technologies
+I use generative AI to support research, writing, prototyping and development.
 
-<img src="https://skillicons.dev/icons?i=md" alt="Markdown" title="Markdown" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
-<img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40">
-
-Markdown · Git · GitHub · Cloudflare
-
-I also use generative AI as part of my research, writing, prototyping and development workflows.
+<sub>Tools I work with: Markdown · Git · GitHub · Cloudflare</sub>
 
 ## Selected projects
 
