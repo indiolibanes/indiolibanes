@@ -33,12 +33,21 @@ I also use generative AI as part of my research, writing, prototyping and develo
 
 ## Selected projects
 
-<a href="https://github.com/indiolibanes/Olympus"><img src="assets/logos/olympus.svg" alt="Olympus" title="Olympus" width="72" height="72"></a>&nbsp;&nbsp;
-<a href="https://github.com/indiolibanes/Olympus#íris"><img src="assets/logos/iris.svg" alt="Íris" title="Íris" width="56" height="56"></a>&nbsp;&nbsp;
-<a href="https://github.com/indiolibanes/Olympus#scrinium"><img src="assets/logos/scrinium.svg" alt="Scrinium" title="Scrinium" width="56" height="56"></a>&nbsp;&nbsp;
-<a href="https://github.com/indiolibanes/Olympus#arca"><img src="assets/logos/arca.svg" alt="Arca" title="Arca" width="56" height="56"></a>&nbsp;&nbsp;
-<a href="https://indiolibanes.dev/olympus/"><img src="assets/logos/nuvem.svg" alt="Nuvem" title="Nuvem" width="56" height="56"></a>&nbsp;&nbsp;
-<a href="https://github.com/indiolibanes/Praxis"><img src="assets/logos/praxis.svg" alt="Praxis" title="Praxis" width="72" height="72"></a>
+<table>
+<tr><th>Olympus and its tools</th><th>Praxis</th></tr>
+<tr>
+<td align="center">
+<a href="https://github.com/indiolibanes/Olympus"><img src="assets/logos/olympus.svg" alt="Olympus" title="Olympus" width="56" height="56"></a>&nbsp;
+<a href="https://github.com/indiolibanes/Olympus#íris"><img src="assets/logos/iris.svg" alt="Íris" title="Íris" width="56" height="56"></a>&nbsp;
+<a href="https://github.com/indiolibanes/Olympus#scrinium"><img src="assets/logos/scrinium.svg" alt="Scrinium" title="Scrinium" width="56" height="56"></a>&nbsp;
+<a href="https://github.com/indiolibanes/Olympus#arca"><img src="assets/logos/arca.svg" alt="Arca" title="Arca" width="56" height="56"></a>&nbsp;
+<a href="https://indiolibanes.dev/olympus/"><img src="assets/logos/nuvem.svg" alt="Nuvem" title="Nuvem" width="56" height="56"></a>
+</td>
+<td align="center">
+<a href="https://github.com/indiolibanes/Praxis"><img src="assets/logos/praxis.svg" alt="Praxis" title="Praxis" width="56" height="56"></a>
+</td>
+</tr>
+</table>
 
 [Portfolio](https://indiolibanes.dev) · [Sophia](https://indiolibanes.dev/sophia/)
 
