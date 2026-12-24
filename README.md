@@ -25,7 +25,7 @@ Technical Writing · Automation · AI-Assisted Development · QA & Acceptance Te
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
 <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/obsidian/obsidian-original.svg" alt="Obsidian" title="Obsidian" width="40" height="40">
+<img src="https://cdn.simpleicons.org/obsidian/7C3AED" alt="Obsidian" title="Obsidian" width="40" height="40">
 
 Markdown · Git · GitHub · Cloudflare · Obsidian
 
