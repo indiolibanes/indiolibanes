@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 240 240" width="480" height="480" role="img" aria-label="Scrinium logo">
+<title>Scrinium</title><style>.sc-ring{animation:sc-draw 1.2s cubic-bezier(.5,0,.2,1) backwards}.sc-body{animation:sc-draw .9s ease-out .35s backwards}.sc-lidp{animation:sc-draw .9s ease-out .5s backwards}
+.sc-d{stroke-dasharray:1 1;stroke-dashoffset:0}.sc-lid{animation:sc-lid 4.8s cubic-bezier(.45,0,.25,1) 1.4s infinite}.sc-orbit{transform-origin:100px 100px;animation:sc-orbit 4.8s cubic-bezier(.45,0,.25,1) 1.4s infinite}
+.sc-dot{opacity:0;transform-box:fill-box;transform-origin:center;animation:sc-dot 4.8s linear 1.4s infinite}.sc-glow{transform-box:fill-box;transform-origin:center;opacity:.55;animation:sc-ign 4.8s ease-out 1.4s infinite}
+.sc-key{animation:sc-key 4.8s ease-out 1.4s infinite}.sc-w{animation:sc-rise .8s ease-out 1.2s backwards}.sc-t{animation:sc-rise .8s ease-out 1.45s backwards}
+@keyframes sc-draw{from{stroke-dashoffset:1}}@keyframes sc-lid{0%,24%{transform:translateY(0)}34%,64%{transform:translateY(-10px)}72%,100%{transform:translateY(0)}}@keyframes sc-orbit{0%{transform:rotate(0)}30%,100%{transform:rotate(360deg)}}
+@keyframes sc-dot{0%{opacity:0;transform:translateY(0) scale(.3)}4%,44%{opacity:1;transform:translateY(0) scale(1)}62%{opacity:1;transform:translateY(46px) scale(.8)}66%,100%{opacity:0;transform:translateY(48px) scale(.4)}}
+@keyframes sc-ign{0%,66%{opacity:.55;transform:scale(1)}76%{opacity:1;transform:scale(1.4)}90%,100%{opacity:.55;transform:scale(1)}}@keyframes sc-key{0%,66%{fill:#8a6a45}74%,92%{fill:#ff8a3d}100%{fill:#8a6a45}}@keyframes sc-rise{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="-20" y="-20" width="240" height="240" rx="56" fill="#14110e"/>
+<defs><radialGradient id="scg"><stop offset="0" stop-color="#ff8a3d" stop-opacity=".85"/><stop offset=".45" stop-color="#ff8a3d" stop-opacity=".25"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient></defs>
+<circle class="sc-ring sc-d" cx="100" cy="100" r="88" pathLength="1" fill="none" stroke="#b99a5b" stroke-width="1.5" transform="rotate(-90 100 100)"/>
+<path class="sc-body sc-d" pathLength="1" d="M62 76V140A38 9 0 0 0 138 140V76" fill="none" stroke="#efe6d2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="sc-lid" fill="none" stroke="#efe6d2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse class="sc-lidp sc-d" pathLength="1" cx="100" cy="60" rx="38" ry="9"/><path class="sc-lidp sc-d" pathLength="1" d="M62 60V76A38 9 0 0 0 138 76V60"/></g>
+<g class="sc-breathe"><circle class="sc-glow" cx="100" cy="110" r="26" fill="url(#scg)"/></g>
+<circle class="sc-key" cx="100" cy="102" r="7.5" fill="#ff8a3d"/><polygon class="sc-key" points="96.2,106 103.8,106 106.4,124 93.6,124" fill="#ff8a3d"/>
+<g class="sc-orbit"><circle class="sc-dot" cx="100" cy="12" r="4" fill="#ff8a3d"/></g>
+</svg>

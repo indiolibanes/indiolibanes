@@ -1,0 +1,108 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}</style>
+<script type="module">
+// Looping supernova for the profile README. Every value is a pure function of
+// the loop phase t (0..1), so the last frame meets the first one.
+import * as THREE from './three.module.js';
+const W = 640, H = 300;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); document.body.appendChild(renderer.domElement);
+renderer.setClearColor(0x05040c);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(42, W / H, 0.1, 100);
+camera.position.set(0, 2.2, 9); camera.lookAt(0, 0, 0);
+
+let seed = 7;
+const rnd = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
+const smooth = (a, b, x) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+
+const glow = (inner, outer) => {
+  const c = document.createElement('canvas'); c.width = c.height = 256;
+  const g = c.getContext('2d'), r = g.createRadialGradient(128, 128, 0, 128, 128, 128);
+  r.addColorStop(0, inner); r.addColorStop(0.25, outer); r.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 256, 256);
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({
+    map: new THREE.CanvasTexture(c), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
+  scene.add(s); return s;
+};
+const halo = glow('rgba(255,190,120,1)', 'rgba(190,60,190,0.45)');
+const core = glow('rgba(255,255,255,1)', 'rgba(255,214,150,0.9)');
+const flash = glow('rgba(255,255,255,1)', 'rgba(150,190,255,0.5)');
+
+const dot = `void main(){ float d = length(gl_PointCoord - .5) * 2.;
+  float a = smoothstep(1., 0., d); gl_FragColor = vec4(vColor * a * vAlpha, 1.); }`;
+function cloud(n, fill) {
+  const pos = [], col = [], extra = [];
+  for (let i = 0; i < n; i++) fill(pos, col, extra);
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  geo.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  geo.setAttribute('extra', new THREE.Float32BufferAttribute(extra, 2));
+  return geo;
+}
+const material = (vertex) => new THREE.ShaderMaterial({
+  uniforms: { r: { value: 0 }, fade: { value: 0 }, spin: { value: 0 } },
+  vertexShader: `attribute vec3 color; attribute vec2 extra; uniform float r, fade, spin;
+    varying vec3 vColor; varying float vAlpha; ${vertex}`,
+  fragmentShader: 'varying vec3 vColor; varying float vAlpha; ' + dot,
+  blending: THREE.AdditiveBlending, depthWrite: false, transparent: true,
+});
+const palette = ['#ff5fa2', '#ffb25c', '#8b6bff', '#5ad6ff', '#ffe6b0'].map((h) => new THREE.Color(h));
+const sphere = () => { const u = rnd() * 2 - 1, a = rnd() * Math.PI * 2, s = Math.sqrt(1 - u * u);
+  return [s * Math.cos(a), u, s * Math.sin(a)]; };
+
+// Ejecta: clumped filaments flying outwards.
+const knots = Array.from({ length: 90 }, () => ({ d: sphere(), v: 0.55 + rnd() * 0.75, c: palette[Math.floor(rnd() * 5)] }));
+const ejectaMat = material(`void main(){
+  float reach = r * extra.x;
+  float a = spin * (1. - .3 * extra.x);
+  vec3 p = position * reach; p.xz = mat2(cos(a), -sin(a), sin(a), cos(a)) * p.xz;
+  vec4 mv = modelViewMatrix * vec4(p, 1.); gl_Position = projectionMatrix * mv;
+  gl_PointSize = extra.y * 34. / -mv.z; vColor = color; vAlpha = fade; }`);
+scene.add(new THREE.Points(cloud(5200, (p, c, e) => {
+  const k = knots[Math.floor(rnd() * knots.length)], j = sphere(), t = rnd();
+  p.push(k.d[0] + j[0] * 0.09, k.d[1] + j[1] * 0.09, k.d[2] + j[2] * 0.09);
+  c.push(k.c.r, k.c.g, k.c.b); e.push(k.v * (0.45 + 0.55 * t), 0.7 + rnd() * 1.6);
+}), ejectaMat));
+
+// Shockwave: a thin tilted ring running ahead of the ejecta.
+const ringMat = material(`void main(){
+  vec4 mv = modelViewMatrix * vec4(position * r, 1.); gl_Position = projectionMatrix * mv;
+  gl_PointSize = extra.y * 30. / -mv.z; vColor = color; vAlpha = fade; }`);
+const ring = new THREE.Points(cloud(2600, (p, c, e) => {
+  const a = rnd() * Math.PI * 2, d = 1 + (rnd() - 0.5) * 0.05;
+  p.push(Math.cos(a) * d, (rnd() - 0.5) * 0.03, Math.sin(a) * d);
+  c.push(0.55, 0.75, 1); e.push(1, 0.6 + rnd());
+}), ringMat);
+ring.rotation.set(0.28, 0, -0.12); scene.add(ring);
+
+const starMat = material(`void main(){
+  vec4 mv = modelViewMatrix * vec4(position, 1.); gl_Position = projectionMatrix * mv;
+  gl_PointSize = extra.y * 16. / -mv.z; vColor = color; vAlpha = .75 + .25 * sin(spin + extra.x); }`);
+scene.add(new THREE.Points(cloud(320, (p, c, e) => {
+  p.push((rnd() - 0.5) * 30, (rnd() - 0.5) * 16, -4 - rnd() * 8);
+  const b = 0.3 + rnd() * 0.6; c.push(b, b, b + 0.1); e.push(rnd() * 6.28, 0.6 + rnd() * 1.4);
+}), starMat));
+
+window.frame = (t) => {
+  // 0-.30 pulse, .30-.40 collapse, .40 detonation, .40-.90 expansion, .86-1 rebirth
+  const collapse = smooth(0.3, 0.4, t) * (t < 0.4 ? 1 : 0);
+  const born = t < 0.4 ? 1 - collapse * 0.8 : smooth(0.84, 1, t);
+  const pulse = 1 + 0.07 * Math.sin(t * Math.PI * 16) * (t < 0.3 ? 1 : 0.4);
+  core.scale.setScalar(2.1 * born * pulse + (t >= 0.4 ? 0.35 * (1 - smooth(0.7, 0.9, t)) : 0));
+  halo.scale.setScalar(4.6 * born * pulse + (t >= 0.4 ? 3 * (1 - smooth(0.4, 0.9, t)) : 0));
+  const f = t < 0.4 ? 0 : Math.exp(-(t - 0.4) * 24);
+  flash.scale.setScalar(2 + 22 * (1 - f)); flash.material.opacity = f;
+  const x = Math.min(1, Math.max(0, (t - 0.4) / 0.55)), out = 1 - Math.pow(1 - x, 2.4);
+  ejectaMat.uniforms.r.value = 0.2 + 5.2 * out;
+  ejectaMat.uniforms.spin.value = x * 0.9;
+  ejectaMat.uniforms.fade.value = t < 0.4 ? 0 : 1 - smooth(0.66, 0.95, t);
+  ringMat.uniforms.r.value = 0.3 + 9 * (1 - Math.pow(1 - x, 1.8));
+  ringMat.uniforms.fade.value = t < 0.4 ? 0 : 1 - smooth(0.5, 0.8, t);
+  starMat.uniforms.spin.value = t * Math.PI * 4;
+  renderer.render(scene, camera);
+  return renderer.domElement.toDataURL('image/png');
+};
+window.ready = true;
+</script>

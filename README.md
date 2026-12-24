@@ -2,7 +2,7 @@
 
 # Hi, I'm Kauê
 
-**Creative Technologist · Scriptwriter · Information Architect**
+**Creative Technologist · Information Architect · Essayist**
 
 *Technology · Language · Aesthetics*
 
@@ -16,7 +16,8 @@ I design knowledge systems, write narratives and build digital experiences at th
 ## Main skills
 
 Information Architecture · Knowledge Management · Storytelling · Scriptwriting<br>
-Creative Technology · UX Writing · Technical Writing · Automation · AI-Assisted Development
+Creative Direction · Creative Technology · Interaction & Motion Design · UX Writing<br>
+Technical Writing · Automation · AI-Assisted Development · QA & Acceptance Testing
 
 ## Tools & technologies
 
@@ -24,20 +25,37 @@ Creative Technology · UX Writing · Technical Writing · Automation · AI-Assis
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
 <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40">
+<img src="https://cdn.simpleicons.org/obsidian/7C3AED" alt="Obsidian" title="Obsidian" width="40" height="40">
 
-Markdown · Git · GitHub · Cloudflare
+Markdown · Git · GitHub · Cloudflare · Obsidian
 
 I also use generative AI as part of my research, writing, prototyping and development workflows.
 
 ## Selected projects
 
-[Portfolio](https://indiolibanes.dev) · [Horologiarius](https://horologiarius.com) · [Sophia](https://indiolibanes.dev/sophia/)
+<table>
+<tr><th>Olympus and its tools</th><th>Praxis</th></tr>
+<tr>
+<td align="center">
+<a href="https://github.com/indiolibanes/Olympus"><img src="assets/logos/olympus.svg" alt="Olympus" title="Olympus" width="56" height="56"></a>&nbsp;
+<a href="https://github.com/indiolibanes/Olympus#íris"><img src="assets/logos/iris.svg" alt="Íris" title="Íris" width="56" height="56"></a>&nbsp;
+<a href="https://github.com/indiolibanes/Olympus#scrinium"><img src="assets/logos/scrinium.svg" alt="Scrinium" title="Scrinium" width="56" height="56"></a>&nbsp;
+<a href="https://github.com/indiolibanes/Olympus#arca"><img src="assets/logos/arca.svg" alt="Arca" title="Arca" width="56" height="56"></a>&nbsp;
+<a href="https://indiolibanes.dev/olympus/"><img src="assets/logos/nuvem.svg" alt="Nuvem" title="Nuvem" width="56" height="56"></a>
+</td>
+<td align="center">
+<a href="https://github.com/indiolibanes/Praxis"><img src="assets/logos/praxis.svg" alt="Praxis" title="Praxis" width="56" height="56"></a>
+</td>
+</tr>
+</table>
 
-**[RHEA](https://github.com/indiolibanes/RHEA)** — A self-hosted workspace for digital libraries, cloud storage and AI assistants.
+[Portfolio](https://indiolibanes.dev) · [Sophia](https://indiolibanes.dev/sophia/)
+
+**[Olympus](https://github.com/indiolibanes/Olympus)** — A self-hosted workspace for digital libraries, cloud storage and AI assistants, born of RHEA.
 
 **[Praxis](https://github.com/indiolibanes/Praxis)** — A professional workspace for organizing opportunities, applications and reusable answers, with an MCP server for AI assistants.
 
-Both projects are under active development.
+Both projects are under active development. Interactive 3D pieces are built with Three.js through AI-assisted development, with concept, art direction and testing by me.
 
 ## Contact me
 
@@ -46,8 +64,8 @@ Both projects are under active development.
 <a href="https://indiolibanes.dev"><img src="https://img.shields.io/badge/Portfolio-6556A3?style=for-the-badge" alt="Portfolio"></a>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/animations/armillary-sphere-static.gif">
-  <img src="assets/animations/armillary-sphere.gif" width="180" alt="">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/animations/supernova-static.webp">
+  <img src="assets/animations/supernova.webp" width="640" alt="A looping supernova: a star collapses, detonates and is born again">
 </picture>
 
 </div>
