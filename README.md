@@ -2,7 +2,7 @@
 
 # Hi, I'm Kauê
 
-**Creative Technologist · Information Architect · Scriptwriter**
+**Creative Technologist · Scriptwriter · Information Architect**
 
 *Technology · Language · Aesthetics*
 
@@ -16,21 +16,30 @@ I design knowledge systems, write narratives and build digital experiences at th
 ## Main skills
 
 Information Architecture · Knowledge Management · Storytelling · Scriptwriting<br>
-Creative Direction · Creative Technology · Interaction & Motion Design · UX Writing<br>
+Creative Direction · Creative Technology · Interaction & Motion Design · UX Writing · Wireframing<br>
 Technical Writing · Automation · AI-Assisted Development · QA & Acceptance Testing
 
 ## Tools & technologies
 
+<img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" title="Three.js (AI-assisted)" width="40" height="40">
 <img src="https://skillicons.dev/icons?i=md" alt="Markdown" title="Markdown" width="40" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
 <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40">
 <img src="https://cdn.simpleicons.org/obsidian/7C3AED" alt="Obsidian" title="Obsidian" width="40" height="40">
-<img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" title="Three.js (AI-assisted)" width="40" height="40">
+<img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="40" height="40">
 
-Markdown · Git · GitHub · Cloudflare · Obsidian · Three.js (AI-assisted)
+Three.js (AI-assisted) · Markdown · Git · GitHub · Cloudflare · Obsidian · Figma
 
 I also use generative AI as part of my research, writing, prototyping and development workflows.
+
+## Meet Sophia
+
+<a href="https://indiolibanes.dev/sophia/"><img src="assets/images/sophia.png" width="240" alt="Sophia, a small white fox with violet ears, writing in an open book"></a>
+
+My original character and guide through interactive stories. Concept, script, art direction and testing are mine; the 3D pieces are built with Three.js through AI-assisted development.
+
+[Meet Sophia](https://indiolibanes.dev/sophia/) · [Prismatic Flight](https://indiolibanes.dev/immersive/)
 
 ## Selected projects
 
@@ -50,13 +59,13 @@ I also use generative AI as part of my research, writing, prototyping and develo
 </tr>
 </table>
 
-[Portfolio](https://indiolibanes.dev) · [Sophia](https://indiolibanes.dev/sophia/)
+[Portfolio](https://indiolibanes.dev)
 
 **[Olympus](https://github.com/indiolibanes/Olympus)** — A self-hosted workspace for digital libraries, cloud storage and AI assistants, born of RHEA.
 
 **[Praxis](https://github.com/indiolibanes/Praxis)** — A professional workspace for organizing opportunities, applications and reusable answers, with an MCP server for AI assistants.
 
-Both projects are under active development. Interactive 3D pieces are built with Three.js through AI-assisted development, with concept, art direction and testing by me.
+Both projects are under active development.
 
 ## Writing
 
