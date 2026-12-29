@@ -2,7 +2,7 @@
 
 # Hi, I'm Kauê
 
-**Creative Technologist · Information Architect · Essayist**
+**Creative Technologist · Information Architect · Scriptwriter**
 
 *Technology · Language · Aesthetics*
 
@@ -26,8 +26,9 @@ Technical Writing · Automation · AI-Assisted Development · QA & Acceptance Te
 <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40">
 <img src="https://cdn.simpleicons.org/obsidian/7C3AED" alt="Obsidian" title="Obsidian" width="40" height="40">
+<img src="https://skillicons.dev/icons?i=threejs" alt="Three.js" title="Three.js (AI-assisted)" width="40" height="40">
 
-Markdown · Git · GitHub · Cloudflare · Obsidian
+Markdown · Git · GitHub · Cloudflare · Obsidian · Three.js (AI-assisted)
 
 I also use generative AI as part of my research, writing, prototyping and development workflows.
 
