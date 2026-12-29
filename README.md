@@ -57,6 +57,14 @@ I also use generative AI as part of my research, writing, prototyping and develo
 
 Both projects are under active development. Interactive 3D pieces are built with Three.js through AI-assisted development, with concept, art direction and testing by me.
 
+## Writing
+
+**[Horologiarius](https://horologiarius.com)** — Essays, readings and notes, with a personal archive and a touch of symbolism.
+
+**[Parallaxis](https://parallaxis.indiolibanes.dev/)** — Essays on pop culture, read closely through its symbols.
+
+**[Writing and editing](https://indiolibanes.dev/writing/)** — Clarity and proofreading service in English and Portuguese.
+
 ## Contact me
 
 <a href="https://www.linkedin.com/in/alencarkaue/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
